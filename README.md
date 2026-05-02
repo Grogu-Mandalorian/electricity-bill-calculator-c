@@ -1,4 +1,5 @@
 Electricity Bill System (C)
+
 A simple console-based Electricity Billing System written in C. This program calculates electricity bills based on unit consumption and displays a formatted bill.
 
 Features: 
